@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nancy Mahatha - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      @property --angle {
+        syntax: '<angle>';
+        initial-value: 0deg;
+        inherits: false;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              playfair: ['Playfair Display', 'serif'],
+              lato: ['Lato', 'sans-serif'],
+            },
+            animation: {
+              'float': 'float 6s ease-in-out infinite',
+              'amazing-float': 'amazing-float 8s ease-in-out infinite',
+              'spin-slow': 'spin 20s linear infinite',
+              'spin-medium': 'spin 15s linear infinite reverse',
+              'spin-fast': 'spin 10s linear infinite',
+              'rotate-glow': 'rotate-glow 10s linear infinite',
+              'pulse-soft': 'pulse-soft 5s ease-in-out infinite',
+              'gradient-shift': 'gradient-shift 4s ease infinite',
+              'float-gentle': 'float-gentle 8s ease-in-out infinite',
+              'scale-up-subtle': 'scale-up-subtle 0.3s ease-in-out forwards',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0px)' },
+                '50%': { transform: 'translateY(-20px)' },
+              },
+              'amazing-float': {
+                  '0%': { transform: 'translateY(0px) rotate(0deg)' },
+                  '25%': { transform: 'translateY(-15px) rotate(-3deg)' },
+                  '50%': { transform: 'translateY(0px) rotate(0deg)' },
+                  '75%': { transform: 'translateY(-15px) rotate(3deg)' },
+                  '100%': { transform: 'translateY(0px) rotate(0deg)' },
+              },
+              'rotate-glow': {
+                  'from': { '--angle': '0deg' },
+                  'to': { '--angle': '360deg' },
+              },
+              'pulse-soft': {
+                '0%, 100%': { transform: 'scale(1)', opacity: '0.4' },
+                '50%': { transform: 'scale(1.1)', opacity: '0.7' },
+              },
+              'gradient-shift': {
+                '0%, 100%': { backgroundPosition: '0% 50%' },
+                '50%': { backgroundPosition: '100% 50%' },
+              },
+              'float-gentle': {
+                '0%, 100%': { transform: 'translateY(0px)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+              'scale-up-subtle': {
+                'from': { transform: 'scale(1)' },
+                'to': { transform: 'scale(1.03)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-[#f0f9ff] dark:bg-slate-900 transition-colors duration-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
